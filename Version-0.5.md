@@ -1,0 +1,1 @@
+Welcome to Version 0.5, the start of this whole thing. Here, the code for the Calculator Portion has now been written up, it is still in Early Alpha but it is nonetheless here regardless. Work shall continue to add the form section and refine this to be better than it was originally!
